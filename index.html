@@ -1,0 +1,175 @@
+﻿<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>for my soul💞</title>
+
+<style>
+body {
+    font-family: Arial;
+    text-align: center;
+    background: linear-gradient(to right, #ff9a9e, #fad0c4);
+    margin: 0;
+}
+
+.page {
+    display: none;
+    padding: 40px;
+}
+
+.active {
+    display: block;
+}
+
+button {
+    padding: 12px 25px;
+    border: none;
+    background: #ff4d6d;
+    color: white;
+    border-radius: 12px;
+    font-size: 18px;
+}
+
+input {
+    padding: 10px;
+    font-size: 18px;
+}
+
+.gallery {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.img-box {
+    background: white;
+    padding: 15px;
+    border-radius: 20px;
+    max-width: 250px;
+}
+
+.img-box img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+#finalText {
+    white-space: pre-line;
+    font-size: 18px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- الصوت -->
+<audio id="song" loop preload="auto">
+    <source src="song.mp3" type="audio/mpeg">
+</audio>
+
+<div id="page1" class="page active">
+    <h2>Enter Password 💖</h2>
+    <input type="password" id="password">
+    <br><br>
+    <button onclick="checkPassword()">دخول</button>
+</div>
+
+<div id="page2" class="page">
+    <h2>حتي لو زعلان منك او اي حاجه...</h2>
+    <p>هركن دا علي جمب دلوقتي ومش هينفع اعدي اليوم دا عادي كدا</p>
+    <button onclick="nextPage(3)">Next</button>
+</div>
+
+<div id="page3" class="page">
+    <p>
+    انا مبنزلش حتي استوريهات لحد ولا كدا  
+    واكيد خدتي بالك بس انهارده مش عيد ميلاد اي حد  
+    دا عيد ميلاد صحبتي وشريكتي ف كل حاجه دلوقتي وبعدين
+    هي مش هتاخد هدايا ولا هتقابلني اصلا ف حبيت اعملها حاجه تكون مميزه وتبقا معاها تفتكرني بيها وانشاء الله تعجبها وتفرحها
+    </p>
+    <button onclick="nextPage(4)">جاهزه ؟</button>
+</div>
+
+<div id="page4" class="page">
+    <div class="gallery">
+
+        <div class="img-box">
+            <img src="img1.jpg">
+            <p>احلي هديه جتلي لحد دلوقتي ومش بقلعها ❤️</p>
+        </div>
+
+        <div class="img-box">
+            <img src="img2.jpg">
+            <p>
+            اجمل عيون شوفتها ❤️  
+            كنت مفكر ان عينك سحراني ف الشعر وكدا بس وبتاع  
+            بس لما شوفتهم غيرت رأيي الصراحه
+            </p>
+        </div>
+
+        <div class="img-box">
+            <img src="img3.jpg">
+        </div>
+
+    </div>
+
+    <button onclick="nextPage(5)">Next</button>
+</div>
+
+<div id="page5" class="page">
+    <p id="finalText"></p>
+    <button onclick="restart()">من الأول ❤️</button>
+</div>
+
+<script>
+
+function showPage(page) {
+    document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+    document.getElementById('page' + page).classList.add('active');
+}
+
+function nextPage(page) {
+    showPage(page);
+    if(page === 5){
+        typeWriter();
+    }
+}
+
+function checkPassword() {
+    let pass = document.getElementById("password").value;
+    if(pass === "232025") {
+        showPage(2);
+        let song = document.getElementById("song");
+        song.play().catch(()=>{});
+    } else {
+        alert("غلط 😅");
+    }
+}
+
+function restart(){
+    location.reload();
+}
+
+let text = `
+
+كل الكلام اللي جوايا مش كفاية وميكفيش
+
+كل سنه ونتي طيبه يا احلي واجمل صاحبه وبنوته ف الدنيا وتفضلي معايا وجمبي زي منتي معايا دايما ف كل حاجه ومصاحباني ف كل حاجه ماشي فيها واكتر حد بثق فيه وبعتمد عليه وبعرف احكيله وجودك بيخليني مطمن حتي لو مبنتكلمش بس بكون بمطمن وكل حاجه كويسه طول محنا مع بعض عشان عارف مهما يحصل وزي مبقولك مهما دايما مهما بلف ف الشارع وبتعب ليا متأكد ان ليا بيت بروحله وبرتاح فيه مش عارف اقولك ايه الصراحه الكلام مش هيخلص مهما قولت بس عايز اقولك ان جه قدامي بنات كتير بس ولا واحده جت معايا ولا فكرت حتي اعوضك بيها كنت دايما عايزك انتي مهما كان اللي حصل بينا اممم عايز اطمنك بحاجه ان افتكري كام مره قولنا هنسيب بعض مني او منك وكام مره اتخانقنا وكام بلوك بينا وكلام وحش وكلللل دا لسا مفيش حاجه فرقتنا دا مش بيلفت انتباهك لحاجه او دي اشاره😂 عموماً احنا صحاب بس مش اكتر ومش عايزك تفكري ف اي حاجه طول منتي عايزاني بس سيبي كل حاجه علي ربنا ثم عليا كل اللي عايزه منك مش تنسيني ف دعواتك وتدعي نكون لبعض ونا كدا كدا ف دماغي ف الوقت اللي لما يبقا ف الحلال دا فيه لازم اخلي اهلي فرحانين بيا ونتي كمان من ضمن اهلي مش عشان انا حاطك ف دماغي وخلاص ف وعد يعلا ونا عمري مقولتلك كلمه وعد دي غير لما بعملها هنكون لبعض علطول ومش هسيب اي غلطه صغيره تمنع اننا نكون لبعض هكون العريس اللي مش فيه عيب😂وهفكرك بكل دا بحبك يا اغلي واعز الناس ع قلبي وربنا ميحرمنيش منك ابدا وتفضلي تقرفيني بهبلك وهرموناتك و تسخني اختي عليا كدا وتعملو عصابه عليا ونا غلبان اصلا بس كدا🌚❤️❤️❤️
+`;
+
+let i = 0;
+
+function typeWriter() {
+    if (i < text.length) {
+        document.getElementById("finalText").innerHTML += text.charAt(i);
+        i++;
+        setTimeout(typeWriter, 25);
+    }
+}
+
+</script>
+
+</body>
+</html>
